@@ -4,6 +4,19 @@
 ![Library](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange)
 ![Status](https://img.shields.io/badge/Status-Completed-green)
 
+📊 Dataset (Kaggle Link)
+
+👉 https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+Data:
+
+Transactions made by European cardholders
+
+0 = Normal, 1 = Fraud
+
+Highly imbalanced (~0.17% fraud)
+
+
 > **A Machine Learning project to detect fraudulent credit card transactions using SMOTE for class imbalance.**
 
 ---
@@ -52,5 +65,6 @@ In fraud detection, **False Negatives** (missing a fraud) cost the bank money. *
     ```
 
 ---
+
 
 **Author:** [Vedant Pawar]
